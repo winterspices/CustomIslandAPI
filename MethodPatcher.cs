@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -101,7 +101,7 @@ namespace CustomIslandAPI
                     yield return new WaitForEndOfFrame();
                 }
 
-                List<IslandHorizon>.Enumerator enumerator = default(List<IslandHorizon>.Enumerator);
+                //List<IslandHorizon>.Enumerator enumerator = default(List<IslandHorizon>.Enumerator);
 
                 GameState.distanceToLand = closestDistance;
 
@@ -109,7 +109,7 @@ namespace CustomIslandAPI
                 field.SetValue(__instance, false);
 
                 yield break;
-                yield break;
+                //yield break;
             }
         }
 
